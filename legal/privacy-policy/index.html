@@ -1,44 +1,610 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-    <!-- Google tag (gtag.js) -->
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KVY33WVMDP"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-  
     gtag('config', 'G-KVY33WVMDP');
   </script>
-  
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <base href="/">
+
   <title>Privacy Policy | Northern Borealis</title>
-  <meta name="description" content="Northern Borealis privacy policy. Learn what information we collect, how we use cookies and analytics, and your rights when you visit our website.">
-  <link rel="canonical" href="legal/privacy-policy/">
+  <meta name="description" content="Read the Northern Borealis privacy policy, including information about cookies, analytics, advertising, affiliate links, third parties and your privacy rights.">
+  <link rel="canonical" href="https://www.northern-borealis.com/legal/privacy-policy/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0d1b1a">
+
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.northern-borealis.com/legal/privacy-policy/">
   <meta property="og:title" content="Privacy Policy | Northern Borealis">
-  <meta property="og:description" content="What information Northern Borealis collects, how we use it, and your privacy rights.">
+  <meta property="og:description" content="Learn what information Northern Borealis uses, how cookies, analytics, advertising and affiliate links work, and the privacy choices available to you.">
   <meta property="og:site_name" content="Northern Borealis">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://www.northern-borealis.com/assets/images/aurora-forecast.webp">
+  <meta property="og:image:secure_url" content="https://www.northern-borealis.com/assets/images/aurora-forecast.webp">
+  <meta property="og:image:alt" content="Northern Lights over an Arctic landscape">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy | Northern Borealis">
+  <meta name="twitter:description" content="Learn how Northern Borealis handles website data, cookies, analytics, advertising and affiliate referrals.">
+  <meta name="twitter:image" content="https://www.northern-borealis.com/assets/images/aurora-forecast.webp">
+  <meta name="twitter:image:alt" content="Northern Lights over an Arctic landscape">
+
   <link rel="icon" href="favicon.ico" sizes="any">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .privacy-shell{
+      padding:64px 0 24px;
+    }
+
+    .privacy-section{
+      margin-top:58px;
+    }
+
+    .privacy-section:first-child{
+      margin-top:0;
+    }
+
+    .privacy-kicker{
+      display:inline-block;
+      margin-bottom:9px;
+      color:var(--green);
+      font-size:.76rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+
+    .privacy-section-head{
+      text-align:center;
+      max-width:760px;
+      margin:0 auto 28px;
+    }
+
+    .privacy-section-head h2,
+    .privacy-copy h2,
+    .privacy-contact h2{
+      font-family:'Sora',sans-serif;
+      color:var(--text);
+      margin:0 0 12px;
+    }
+
+    .privacy-section-head h2{
+      font-size:clamp(1.55rem,3vw,2.15rem);
+    }
+
+    .privacy-section-head p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.7;
+    }
+
+    /* INTRO */
+
+    .privacy-intro{
+      display:grid;
+      grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);
+      gap:22px;
+      align-items:stretch;
+    }
+
+    .privacy-copy,
+    .privacy-update{
+      border:1px solid var(--border);
+      border-radius:22px;
+      background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.035),
+        rgba(255,255,255,.012)
+      );
+      box-shadow:0 16px 44px rgba(0,0,0,.14);
+    }
+
+    .privacy-copy{
+      padding:30px;
+    }
+
+    .privacy-copy p{
+      color:var(--muted);
+      line-height:1.75;
+      margin:0 0 15px;
+    }
+
+    .privacy-copy p:last-child{
+      margin-bottom:0;
+    }
+
+    .privacy-update{
+      padding:28px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .privacy-update-icon{
+      width:46px;
+      height:46px;
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:rgba(95,214,165,.08);
+      border:1px solid rgba(95,214,165,.18);
+      font-size:1.2rem;
+      margin-bottom:15px;
+    }
+
+    .privacy-update strong{
+      font-family:'Sora',sans-serif;
+      color:var(--text);
+      font-size:1.05rem;
+      line-height:1.45;
+    }
+
+    .privacy-update p{
+      color:var(--muted);
+      line-height:1.65;
+      margin:9px 0 0;
+      font-size:.9rem;
+    }
+
+    .privacy-date{
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      margin-top:16px;
+      color:var(--green);
+      font-size:.78rem;
+      font-weight:700;
+    }
+
+    /* AT A GLANCE */
+
+    .privacy-summary{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .privacy-summary-card{
+      padding:25px;
+      border:1px solid var(--border);
+      border-radius:19px;
+      background:var(--card);
+      box-shadow:0 12px 34px rgba(0,0,0,.12);
+    }
+
+    .privacy-summary-icon{
+      width:43px;
+      height:43px;
+      border-radius:13px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin-bottom:16px;
+      background:rgba(95,214,165,.08);
+      border:1px solid rgba(95,214,165,.18);
+      font-size:1.1rem;
+    }
+
+    .privacy-summary-card h3{
+      font-family:'Sora',sans-serif;
+      color:var(--text);
+      font-size:1rem;
+      margin:0 0 8px;
+    }
+
+    .privacy-summary-card p{
+      color:var(--muted);
+      font-size:.89rem;
+      line-height:1.65;
+      margin:0;
+    }
+
+    /* LEGAL SECTIONS */
+
+    .legal-block{
+      margin-top:18px;
+      padding:30px;
+      border:1px solid var(--border);
+      border-radius:21px;
+      background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.035),
+        rgba(255,255,255,.012)
+      );
+    }
+
+    .legal-block:first-child{
+      margin-top:0;
+    }
+
+    .legal-number{
+      display:block;
+      margin-bottom:10px;
+      color:var(--green);
+      font-family:'Sora',sans-serif;
+      font-size:.76rem;
+      font-weight:800;
+      letter-spacing:.11em;
+    }
+
+    .legal-block h2{
+      margin:0 0 13px;
+      color:var(--text);
+      font-family:'Sora',sans-serif;
+      font-size:1.35rem;
+    }
+
+    .legal-block p{
+      margin:0 0 14px;
+      color:var(--muted);
+      line-height:1.75;
+      font-size:.94rem;
+    }
+
+    .legal-block p:last-child{
+      margin-bottom:0;
+    }
+
+    .legal-block a{
+      color:var(--green);
+    }
+
+    /* DATA TYPES */
+
+    .data-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin-top:20px;
+    }
+
+    .data-item{
+      padding:20px;
+      border-radius:16px;
+      background:rgba(255,255,255,.02);
+      border:1px solid var(--border);
+    }
+
+    .data-icon{
+      font-size:1.15rem;
+      margin-bottom:10px;
+    }
+
+    .data-item strong{
+      display:block;
+      color:var(--text);
+      font-family:'Sora',sans-serif;
+      font-size:.88rem;
+      margin-bottom:7px;
+    }
+
+    .data-item span{
+      display:block;
+      color:var(--muted);
+      font-size:.82rem;
+      line-height:1.55;
+    }
+
+    /* USES */
+
+    .use-grid{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:10px;
+      margin-top:20px;
+    }
+
+    .use-item{
+      text-align:center;
+      padding:19px 11px;
+      border:1px solid var(--border);
+      border-radius:15px;
+      background:rgba(255,255,255,.02);
+    }
+
+    .use-icon{
+      font-size:1.2rem;
+      margin-bottom:9px;
+    }
+
+    .use-item strong{
+      display:block;
+      color:var(--text);
+      font-size:.79rem;
+      margin-bottom:5px;
+    }
+
+    .use-item span{
+      display:block;
+      color:var(--muted);
+      font-size:.7rem;
+      line-height:1.45;
+    }
+
+    /* COOKIES */
+
+    .cookie-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:12px;
+      margin-top:20px;
+    }
+
+    .cookie-card{
+      padding:21px;
+      border-radius:17px;
+      border:1px solid var(--border);
+      background:var(--card);
+    }
+
+    .cookie-card strong{
+      display:block;
+      font-family:'Sora',sans-serif;
+      color:var(--text);
+      font-size:.88rem;
+      margin-bottom:7px;
+    }
+
+    .cookie-card p{
+      margin:0;
+      font-size:.8rem;
+      line-height:1.55;
+    }
+
+    /* IMPORTANT NOTES */
+
+    .privacy-note{
+      margin-top:20px;
+      padding:23px 25px;
+      border-radius:18px;
+      background:rgba(95,214,165,.055);
+      border:1px solid rgba(95,214,165,.18);
+      border-left:3px solid var(--green);
+    }
+
+    .privacy-note strong{
+      display:block;
+      color:var(--text);
+      font-family:'Sora',sans-serif;
+      margin-bottom:7px;
+    }
+
+    .privacy-note p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.65;
+      font-size:.89rem;
+    }
+
+    /* RIGHTS */
+
+    .rights-panel{
+      margin-top:20px;
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:10px;
+    }
+
+    .right-item{
+      display:flex;
+      align-items:flex-start;
+      gap:12px;
+      padding:16px 17px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.02);
+    }
+
+    .right-check{
+      flex:0 0 auto;
+      width:27px;
+      height:27px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:rgba(95,214,165,.09);
+      border:1px solid rgba(95,214,165,.2);
+      color:var(--green);
+      font-size:.75rem;
+      font-weight:800;
+    }
+
+    .right-item span{
+      color:var(--muted);
+      font-size:.87rem;
+      line-height:1.55;
+    }
+
+    .right-item strong{
+      color:var(--text);
+    }
+
+    /* CONTACT */
+
+    .privacy-contact{
+      margin-top:58px;
+      padding:34px;
+      border-radius:23px;
+      border:1px solid var(--border);
+      background:
+        radial-gradient(
+          circle at 10% 0%,
+          rgba(95,214,165,.09),
+          transparent 42%
+        ),
+        var(--card);
+      text-align:center;
+    }
+
+    .privacy-contact p{
+      max-width:680px;
+      margin:0 auto 20px;
+      color:var(--muted);
+      line-height:1.7;
+    }
+
+    /* RELATED */
+
+    .privacy-related{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .privacy-related-card{
+      display:block;
+      padding:24px;
+      border:1px solid var(--border);
+      border-radius:19px;
+      background:var(--card);
+      text-decoration:none!important;
+      transition:
+        transform .2s ease,
+        border-color .2s ease,
+        background .2s ease;
+    }
+
+    .privacy-related-card:hover{
+      transform:translateY(-2px);
+      border-color:rgba(95,214,165,.32);
+      background:rgba(95,214,165,.035);
+    }
+
+    .privacy-related-card,
+    .privacy-related-card:hover,
+    .privacy-related-card:focus,
+    .privacy-related-card h3,
+    .privacy-related-card p,
+    .privacy-related-card span{
+      text-decoration:none!important;
+    }
+
+    .privacy-related-card h3{
+      font-family:'Sora',sans-serif;
+      color:var(--text);
+      font-size:1rem;
+      margin:0 0 7px;
+    }
+
+    .privacy-related-card p{
+      color:var(--muted);
+      font-size:.87rem;
+      line-height:1.6;
+      margin:0 0 12px;
+    }
+
+    .privacy-related-card span{
+      color:var(--green);
+      font-weight:700;
+      font-size:.82rem;
+    }
+
+    @media(max-width:900px){
+      .use-grid{
+        grid-template-columns:repeat(3,1fr);
+      }
+
+      .cookie-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:760px){
+      .privacy-intro{
+        grid-template-columns:1fr;
+      }
+
+      .privacy-summary,
+      .data-grid,
+      .privacy-related{
+        grid-template-columns:1fr;
+      }
+
+      .use-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .rights-panel{
+        grid-template-columns:1fr;
+      }
+    }
+
+    @media(max-width:520px){
+      .privacy-shell{
+        padding-top:46px;
+      }
+
+      .privacy-copy,
+      .privacy-update,
+      .legal-block,
+      .privacy-contact{
+        padding:22px 19px;
+      }
+
+      .use-grid,
+      .cookie-grid{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.northern-borealis.com/"},
-    {"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://www.northern-borealis.com/legal/privacy-policy/"}
-  ]}
+  {
+    "@context":"https://schema.org",
+    "@type":"BreadcrumbList",
+    "itemListElement":[
+      {
+        "@type":"ListItem",
+        "position":1,
+        "name":"Home",
+        "item":"https://www.northern-borealis.com/"
+      },
+      {
+        "@type":"ListItem",
+        "position":2,
+        "name":"Privacy Policy",
+        "item":"https://www.northern-borealis.com/legal/privacy-policy/"
+      }
+    ]
+  }
   </script>
 
-    <!-- Stay22 Script -->
-   <script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebPage",
+    "name":"Privacy Policy",
+    "url":"https://www.northern-borealis.com/legal/privacy-policy/",
+    "description":"Privacy policy for Northern Borealis, including information about cookies, analytics, advertising, affiliate links and visitor privacy rights.",
+    "isPartOf":{
+      "@type":"WebSite",
+      "name":"Northern Borealis",
+      "url":"https://www.northern-borealis.com/"
+    },
+    "publisher":{
+      "@type":"Organization",
+      "name":"Northern Borealis",
+      "url":"https://www.northern-borealis.com/"
+    }
+  }
+  </script>
+
+  <!-- Stay22 Script -->
+  <script>
     (function (s, t, a, y, twenty, two) {
       s.Stay22 = s.Stay22 || {};
       s.Stay22.params = { lmaID: '6a4f98a11b2dc574185dfc26' };
@@ -49,15 +615,14 @@
       two.parentNode.insertBefore(twenty, two);
     })(window, document, 'script', 'https://scripts.stay22.com/letmeallez.js');
   </script>
-  
 </head>
+
 <body>
-  <header id="header" class="site-header">
+
+<header id="header" class="site-header">
   <div class="container nav">
 
-    <!-- BRAND + LIVE KP -->
     <div class="nav-left">
-
       <a href="." class="logo" aria-label="Northern Borealis home">
         Northern<span>Borealis</span>
       </a>
@@ -68,24 +633,14 @@
          title="Current live Kp index — view the full Northern Lights forecast">
 
         <span class="kp-pill-dot" id="kpPillDot"></span>
-
-        <span class="kp-pill-label">
-          Current Kp Index
-        </span>
-
+        <span class="kp-pill-label">Current Kp Index</span>
         <span class="kp-pill-value" id="kpPillValue">–</span>
-
       </a>
-
     </div>
 
-
-    <!-- DESKTOP / MOBILE NAVIGATION -->
     <ul class="nav-links" id="navLinks">
 
-      <!-- DESTINATIONS DROPDOWN -->
       <li class="nav-dropdown">
-
         <a href="destinations/" class="nav-dropdown-toggle">
           Destinations
           <svg class="nav-chevron"
@@ -135,31 +690,21 @@
           </a>
 
           <div class="dropdown-footer">
-            <a href="destinations/">
-              Explore all destinations →
-            </a>
+            <a href="destinations/">Explore all destinations →</a>
           </div>
-
         </div>
-
       </li>
 
-
-      <!-- TOURS -->
       <li>
         <a href="tours/">Tours</a>
       </li>
 
-
-      <!-- WHEN TO GO -->
       <li>
         <a href="guides/best-time-to-see-northern-lights/">
           When to Go
         </a>
       </li>
 
-
-      <!-- GUIDES DROPDOWN -->
       <li class="nav-dropdown">
 
         <a href="guides/" class="nav-dropdown-toggle">
@@ -231,13 +776,9 @@
               Browse all Northern Lights guides →
             </a>
           </div>
-
         </div>
-
       </li>
 
-
-      <!-- FORECAST -->
       <li>
         <a href="forecast/" class="nav-forecast">
           Forecast
@@ -246,115 +787,731 @@
 
     </ul>
 
-
-    <!-- MOBILE MENU -->
     <button class="menu-btn"
             id="menuBtn"
             aria-label="Toggle menu"
             aria-expanded="false">
-
       <span></span>
       <span></span>
       <span></span>
-
     </button>
 
   </div>
 </header>
-  <!-- HERO -->
-  <section class="page-hero" style="min-height:40vh;background:linear-gradient(135deg,#0d1b1a 0%,#12302c 100%)">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <nav class="breadcrumb"><a href=".">Home</a> › <span>Privacy Policy</span></nav>
-      <span class="eyebrow">Your Privacy</span>
-      <h1>Privacy <span>Policy</span></h1>
-      <p>What we collect, how we use it, and the choices you have when you visit Northern Borealis.</p>
-    </div>
-  </section>
-  <main class="article">
-    <div class="container-narrow">
 
-      <p><em>Last updated: July 2026</em></p>
 
-      <p class="lead">Your privacy matters to us. This Privacy Policy explains what information Northern Borealis ("we," "us," or "our") collects when you visit our website, how we use it, and the choices and rights you have. By using our site, you agree to the practices described here.</p>
+<!-- HERO -->
 
-      <!-- INFO WE COLLECT -->
-      <h2 class="h2-mt">Information We Collect</h2>
-      <p>We aim to collect as little personal data as possible. Depending on how you use the site, this may include:</p>
-      <ul class="tour-features">
-        <li>• <strong>Usage &amp; device data:</strong> anonymous or aggregated information such as your browser type, device, operating system, approximate location, pages visited, referring site and time spent — collected automatically via analytics tools.</li>
-        <li>• <strong>Cookies &amp; similar technologies:</strong> small files stored on your device to help the site function, understand traffic, and track affiliate referrals (see below).</li>
-        <li>• <strong>Contact information:</strong> only if you voluntarily contact us — in which case we receive your email address and any details you choose to share.</li>
-      </ul>
-      <p>We do <strong>not</strong> ask for or store sensitive personal information, and we do not process payments on this site — all bookings are handled by third-party platforms.</p>
+<section class="page-hero"
+         style="background:url('assets/images/aurora-forecast.webp') center/cover no-repeat;">
 
-      <!-- HOW WE USE -->
-      <h2 class="h2-mt">How We Use Your Information</h2>
-      <p>We use the information we collect to:</p>
-      <ul class="tour-features">
-        <li>• Operate, maintain and improve our website and content.</li>
-        <li>• Understand how visitors find and use the site so we can make it better.</li>
-        <li>• Track referrals to our affiliate partners so bookings can be correctly attributed to us.</li>
-        <li>• Respond to your enquiries when you contact us.</li>
-        <li>• Keep the site secure and detect or prevent technical issues and abuse.</li>
-      </ul>
+  <div class="hero-overlay"></div>
 
-      <!-- COOKIES -->
-      <h2 class="h2-mt">Cookies &amp; Analytics</h2>
-      <p>Cookies are small text files placed on your device. We use them, along with third-party analytics services, to understand site traffic and improve your experience. We may use:</p>
-      <ul class="tour-features">
-        <li>• <strong>Essential cookies</strong> — needed for the site to function correctly.</li>
-        <li>• <strong>Analytics cookies</strong> — to measure traffic and understand how the site is used (in aggregate).</li>
-        <li>• <strong>Affiliate cookies</strong> — when you click an affiliate link, our partners may place a cookie to attribute any resulting booking to us.</li>
-      </ul>
-      <p>You can control or disable cookies through your browser settings. Please note that if you disable certain cookies, some features of the site may not work as intended.</p>
+  <div class="hero-content">
 
-      <!-- AFFILIATE LINKS -->
-      <h2 class="h2-mt">Affiliate Links &amp; Third Parties</h2>
-      <p>Our site contains links to third-party booking platforms and affiliate partners. When you click through and visit those sites, their own privacy policies and terms apply — not ours. We are not responsible for the content or privacy practices of third-party websites, and we encourage you to review their policies. You can learn more about how these links work on our <a href="legal/affiliate-disclosure/">Affiliate Disclosure</a> page.</p>
+    <nav class="breadcrumb">
+      <a href=".">Home</a> › <span>Privacy Policy</span>
+    </nav>
 
-      <!-- DATA SHARING -->
-      <h2 class="h2-mt">How We Share Information</h2>
-      <p>We do <strong>not</strong> sell your personal information. We may share limited, non-personal or aggregated data with trusted service providers (such as analytics and hosting providers) purely to operate and improve the site, or where we are legally required to do so.</p>
+    <span class="eyebrow">Your Privacy</span>
 
-      <!-- DATA RETENTION -->
-      <h2 class="h2-mt">Data Retention</h2>
-      <p>We keep information only for as long as necessary for the purposes described in this policy, or as required by law. Anonymous analytics data may be retained in aggregate form. If you contact us by email, we keep your message only as long as needed to respond and maintain our records.</p>
+    <h1>
+      Privacy <span>Policy</span>
+    </h1>
 
-      <!-- YOUR RIGHTS -->
-      <h2 class="h2-mt">Your Rights</h2>
-      <p>Depending on your location (for example, under the EU General Data Protection Regulation (GDPR), the UK GDPR, or similar laws), you may have the right to:</p>
-      <ul class="tour-features">
-        <li>• Access the personal data we hold about you.</li>
-        <li>• Request that we correct or update inaccurate data.</li>
-        <li>• Request that we delete your personal data.</li>
-        <li>• Object to or restrict certain processing of your data.</li>
-        <li>• Withdraw consent where processing is based on consent.</li>
-      </ul>
-      <p>To exercise any of these rights, please contact us via our <a href="contact/">contact page</a>. We will respond within the timeframe required by applicable law.</p>
+    <p>
+      Clear information about what data Northern Borealis uses,
+      why we use it and the choices available to you.
+    </p>
 
-      <!-- CHILDREN -->
-      <h2 class="h2-mt">Children's Privacy</h2>
-      <p>Our website is not directed at children under 16, and we do not knowingly collect personal data from them. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+  </div>
 
-      <!-- CHANGES -->
-      <h2 class="h2-mt">Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal reasons. Any changes will be posted on this page with a revised "last updated" date. We encourage you to review this page periodically.</p>
+</section>
 
-      <!-- CONTACT -->
-      <h2 class="h2-mt">Contact Us</h2>
-      <p>If you have any questions or concerns about this Privacy Policy or how we handle your data, please get in touch via our <a href="contact/">contact page</a>. We're happy to help.</p>
 
-      <!-- RELATED -->
-      <h2 class="h2-mt">Learn More</h2>
-      <div class="grid grid-3">
-        <a href="legal/about/" class="card card-text"><div class="card-body"><h3>About Us</h3><p>Who we are and how we choose the tours we recommend.</p><span class="card-link">Read more</span></div></a>
-        <a href="legal/affiliate-disclosure/" class="card card-text"><div class="card-body"><h3>Affiliate Disclosure</h3><p>How we're funded, and our promise of independent recommendations.</p><span class="card-link">Read more</span></div></a>
-        <a href="contact/" class="card card-text"><div class="card-body"><h3>Contact Us</h3><p>Questions, corrections or suggestions — we'd love to hear from you.</p><span class="card-link">Get in touch</span></div></a>
+<main class="article privacy-shell">
+
+  <div class="container-narrow">
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="privacy-section">
+
+      <div class="privacy-intro">
+
+        <div class="privacy-copy">
+
+          <span class="privacy-kicker">Our Approach</span>
+
+          <h2>Your Privacy at Northern Borealis</h2>
+
+          <p>
+            This Privacy Policy explains what information Northern Borealis
+            ("we," "us," or "our") may collect when you visit our website,
+            how that information is used and the choices and rights available
+            to you.
+          </p>
+
+          <p>
+            We aim to collect only the information reasonably necessary to
+            operate, understand and improve the website. Northern Borealis
+            does not process tour bookings or customer payments directly;
+            bookings made through third-party platforms are handled by those
+            providers under their own terms and privacy policies.
+          </p>
+
+          <p>
+            By using Northern Borealis, you acknowledge the practices
+            described in this policy.
+          </p>
+
+        </div>
+
+
+        <aside class="privacy-update">
+
+          <div class="privacy-update-icon">🔒</div>
+
+          <strong>
+            We believe privacy information should be understandable,
+            not buried in unnecessary legal language.
+          </strong>
+
+          <p>
+            This page explains the main technologies and third-party
+            services that may be involved when you use Northern Borealis.
+          </p>
+
+          <div class="privacy-date">
+            ◷ Last updated: October 2026
+          </div>
+
+        </aside>
+
       </div>
 
-    </div>
-  </main>
+    </section>
+
+
+    <!-- AT A GLANCE -->
+
+    <section class="privacy-section">
+
+      <div class="privacy-section-head">
+
+        <span class="privacy-kicker">At a Glance</span>
+
+        <h2>The Essentials</h2>
+
+        <p>
+          A quick overview of how Northern Borealis approaches visitor
+          information before you read the full policy below.
+        </p>
+
+      </div>
+
+
+      <div class="privacy-summary">
+
+        <div class="privacy-summary-card">
+
+          <div class="privacy-summary-icon">⌁</div>
+
+          <h3>Limited Data Collection</h3>
+
+          <p>
+            We collect or receive limited technical and usage information
+            needed to operate, analyse and improve the website.
+          </p>
+
+        </div>
+
+
+        <div class="privacy-summary-card">
+
+          <div class="privacy-summary-icon">⊘</div>
+
+          <h3>We Don't Sell Your Data</h3>
+
+          <p>
+            Northern Borealis does not directly sell visitors' personal
+            information in exchange for money.
+          </p>
+
+        </div>
+
+
+        <div class="privacy-summary-card">
+
+          <div class="privacy-summary-icon">⚙</div>
+
+          <h3>You Have Choices</h3>
+
+          <p>
+            Depending on your location, you may have rights concerning
+            personal data and choices regarding cookies and similar
+            technologies.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- INFORMATION WE COLLECT -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">01 · INFORMATION</span>
+
+        <h2>Information We Collect</h2>
+
+        <p>
+          The information available to us depends on how you interact with
+          Northern Borealis and which website services or technologies are
+          active during your visit.
+        </p>
+
+
+        <div class="data-grid">
+
+          <div class="data-item">
+
+            <div class="data-icon">◉</div>
+
+            <strong>Usage & Device Data</strong>
+
+            <span>
+              Information such as browser type, device type, operating
+              system, approximate location, pages visited, referring source
+              and interaction with the website may be collected through
+              analytics and similar technologies.
+            </span>
+
+          </div>
+
+
+          <div class="data-item">
+
+            <div class="data-icon">◌</div>
+
+            <strong>Cookies & Similar Technologies</strong>
+
+            <span>
+              Cookies and related technologies may be used for site
+              functionality, analytics, advertising and attribution of
+              affiliate referrals.
+            </span>
+
+          </div>
+
+
+          <div class="data-item">
+
+            <div class="data-icon">✉</div>
+
+            <strong>Information You Send Us</strong>
+
+            <span>
+              If you contact us voluntarily, we receive the information you
+              provide, such as your email address, message and any other
+              details you choose to include.
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="privacy-note">
+
+          <strong>Bookings and payments are handled elsewhere.</strong>
+
+          <p>
+            Northern Borealis is an independent travel guide and does not
+            directly process payments for the tours or travel products
+            featured on the website. When you visit or book through a
+            third-party provider, that provider's own privacy policy applies.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- HOW INFORMATION IS USED -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">02 · PURPOSE</span>
+
+        <h2>How We Use Information</h2>
+
+        <p>
+          Information collected through Northern Borealis may be used for
+          purposes connected with operating, understanding and improving
+          the website.
+        </p>
+
+
+        <div class="use-grid">
+
+          <div class="use-item">
+            <div class="use-icon">⌂</div>
+            <strong>Operate the Site</strong>
+            <span>Maintain website functionality and deliver content.</span>
+          </div>
+
+          <div class="use-item">
+            <div class="use-icon">⌕</div>
+            <strong>Understand Usage</strong>
+            <span>Learn how visitors find and use Northern Borealis.</span>
+          </div>
+
+          <div class="use-item">
+            <div class="use-icon">↗</div>
+            <strong>Affiliate Attribution</strong>
+            <span>Help qualifying referrals and bookings be attributed.</span>
+          </div>
+
+          <div class="use-item">
+            <div class="use-icon">✉</div>
+            <strong>Respond to You</strong>
+            <span>Reply when you contact us with questions or feedback.</span>
+          </div>
+
+          <div class="use-item">
+            <div class="use-icon">✓</div>
+            <strong>Security</strong>
+            <span>Identify technical problems, misuse or security issues.</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- COOKIES -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">03 · COOKIES</span>
+
+        <h2>Cookies, Analytics & Advertising</h2>
+
+        <p>
+          Cookies are small pieces of information stored on or accessed from
+          your device. Northern Borealis and third-party services used by the
+          website may use cookies or similar technologies for several
+          purposes.
+        </p>
+
+
+        <div class="cookie-grid">
+
+          <div class="cookie-card">
+
+            <strong>Essential</strong>
+
+            <p>
+              Technologies required for website functionality, security or
+              other features necessary to provide the site.
+            </p>
+
+          </div>
+
+
+          <div class="cookie-card">
+
+            <strong>Analytics</strong>
+
+            <p>
+              Technologies that help us understand traffic, visitor behaviour
+              and how people interact with the website.
+            </p>
+
+          </div>
+
+
+          <div class="cookie-card">
+
+            <strong>Advertising</strong>
+
+            <p>
+              Advertising partners may use cookies or similar technologies
+              to deliver, measure and manage advertising shown on the site,
+              subject to applicable consent requirements.
+            </p>
+
+          </div>
+
+
+          <div class="cookie-card">
+
+            <strong>Affiliate</strong>
+
+            <p>
+              When you follow an affiliate link, a partner may use cookies or
+              other attribution technology to determine whether a resulting
+              booking or purchase originated from Northern Borealis.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <p style="margin-top:20px;">
+          You can control cookies through your browser and, where available,
+          through consent or privacy controls presented on the website.
+          Disabling certain technologies may affect some website features or
+          prevent referrals from being correctly attributed.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- AFFILIATE LINKS -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">04 · THIRD PARTIES</span>
+
+        <h2>Affiliate Links & Third-Party Websites</h2>
+
+        <p>
+          Northern Borealis contains links to third-party websites,
+          including tour operators, booking platforms, accommodation
+          providers and other travel services.
+        </p>
+
+        <p>
+          When you follow one of these links, you leave Northern Borealis.
+          The third party may collect information according to its own
+          privacy policy, cookie policy and terms. We do not control the
+          privacy practices of third-party websites.
+        </p>
+
+        <p>
+          Some of these links are affiliate links. This means Northern
+          Borealis may receive a commission when a qualifying booking or
+          purchase is made through the link, at no additional cost to you.
+          You can learn more on our
+          <a href="legal/affiliate-disclosure/">Affiliate Disclosure</a>.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- DATA SHARING -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">05 · DATA SHARING</span>
+
+        <h2>How Information May Be Shared</h2>
+
+        <p>
+          Northern Borealis does not directly sell visitors' personal
+          information in exchange for money.
+        </p>
+
+        <p>
+          Information may be processed by third-party service providers used
+          to operate the website, provide analytics, deliver advertising,
+          support affiliate attribution, maintain security or provide other
+          website functionality. These providers may process information
+          according to their own privacy terms and applicable law.
+        </p>
+
+        <p>
+          Information may also be disclosed where reasonably necessary to
+          comply with applicable law, legal obligations or valid requests
+          from public authorities.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- RETENTION -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">06 · RETENTION</span>
+
+        <h2>Data Retention</h2>
+
+        <p>
+          We aim to retain information only for as long as reasonably
+          necessary for the purposes for which it was collected, to maintain
+          appropriate records, or to meet applicable legal requirements.
+        </p>
+
+        <p>
+          Analytics and other website usage information may be retained by
+          the relevant service provider according to its configured retention
+          period and policies. If you contact us directly, correspondence may
+          be kept for as long as reasonably necessary to respond, maintain
+          records or handle follow-up matters.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- RIGHTS -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">07 · YOUR RIGHTS</span>
+
+        <h2>Your Privacy Rights</h2>
+
+        <p>
+          Depending on where you live and the privacy laws that apply to you,
+          you may have certain rights relating to your personal information.
+          These can include:
+        </p>
+
+
+        <div class="rights-panel">
+
+          <div class="right-item">
+            <div class="right-check">✓</div>
+            <span>
+              <strong>Access</strong> personal data that we hold about you.
+            </span>
+          </div>
+
+          <div class="right-item">
+            <div class="right-check">✓</div>
+            <span>
+              <strong>Correction</strong> of inaccurate or incomplete
+              personal information.
+            </span>
+          </div>
+
+          <div class="right-item">
+            <div class="right-check">✓</div>
+            <span>
+              <strong>Deletion</strong> of personal data in circumstances
+              where applicable law provides that right.
+            </span>
+          </div>
+
+          <div class="right-item">
+            <div class="right-check">✓</div>
+            <span>
+              <strong>Restriction or objection</strong> to certain forms of
+              processing where applicable.
+            </span>
+          </div>
+
+          <div class="right-item">
+            <div class="right-check">✓</div>
+            <span>
+              <strong>Withdrawal of consent</strong> where processing relies
+              on your consent.
+            </span>
+          </div>
+
+          <div class="right-item">
+            <div class="right-check">✓</div>
+            <span>
+              <strong>Other rights</strong> provided by applicable privacy
+              law in your jurisdiction.
+            </span>
+          </div>
+
+        </div>
+
+
+        <p style="margin-top:20px;">
+          To make a privacy-related request concerning information controlled
+          by Northern Borealis, please use our
+          <a href="contact/">contact page</a>. We may need enough information
+          to understand and appropriately respond to your request.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHILDREN -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">08 · CHILDREN</span>
+
+        <h2>Children's Privacy</h2>
+
+        <p>
+          Northern Borealis is a general travel information website and is
+          not directed at children under 16. We do not knowingly seek to
+          collect personal information directly from children under 16.
+        </p>
+
+        <p>
+          If you believe that a child has provided personal information to
+          us directly, please contact us so that we can review the matter and
+          take appropriate action.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- POLICY CHANGES -->
+
+    <section class="privacy-section">
+
+      <div class="legal-block">
+
+        <span class="legal-number">09 · POLICY UPDATES</span>
+
+        <h2>Changes to This Privacy Policy</h2>
+
+        <p>
+          Northern Borealis may update this Privacy Policy from time to time
+          to reflect changes to the website, the services we use, applicable
+          requirements or our privacy practices.
+        </p>
+
+        <p>
+          When the policy is updated, the revised version will be published
+          on this page and the "Last updated" date will be changed
+          accordingly. We encourage visitors to review this page periodically.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="privacy-contact">
+
+      <span class="privacy-kicker">Privacy Questions</span>
+
+      <h2>Questions About Your Data?</h2>
+
+      <p>
+        If you have a question about this Privacy Policy, want to raise a
+        privacy concern or wish to exercise an applicable privacy right,
+        you can contact Northern Borealis directly.
+      </p>
+
+      <a href="contact/" class="btn">
+        Contact Northern Borealis
+      </a>
+
+    </section>
+
+
+    <!-- RELATED -->
+
+    <section class="privacy-section">
+
+      <div class="privacy-section-head">
+
+        <span class="privacy-kicker">Northern Borealis</span>
+
+        <h2>Learn More</h2>
+
+        <p>
+          Find out more about Northern Borealis, how the website is funded
+          and how to get in touch.
+        </p>
+
+      </div>
+
+
+      <div class="privacy-related">
+
+        <a href="legal/about/" class="privacy-related-card">
+
+          <h3>About Northern Borealis</h3>
+
+          <p>
+            Learn what Northern Borealis covers and how we research and
+            compare Northern Lights travel experiences.
+          </p>
+
+          <span>About us →</span>
+
+        </a>
+
+
+        <a href="legal/affiliate-disclosure/"
+           class="privacy-related-card">
+
+          <h3>Affiliate Disclosure</h3>
+
+          <p>
+            See how affiliate links work, how Northern Borealis may earn
+            commissions and what that means for our readers.
+          </p>
+
+          <span>Read the disclosure →</span>
+
+        </a>
+
+
+        <a href="contact/" class="privacy-related-card">
+
+          <h3>Contact Us</h3>
+
+          <p>
+            Questions, corrections, privacy enquiries or suggestions?
+            Get in touch with Northern Borealis.
+          </p>
+
+          <span>Contact us →</span>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+  </div>
+
+</main>
+
 
 <footer class="site-footer">
 
@@ -362,6 +1519,7 @@
 
 
     <!-- TOP BRAND ROW -->
+
     <div class="footer-brand-row">
 
       <div class="footer-brand-main">
@@ -379,6 +1537,7 @@
 
 
       <!-- LIVE AURORA STATUS -->
+
       <a href="forecast/"
          class="footer-aurora-status"
          aria-label="View the current Northern Lights forecast">
@@ -389,11 +1548,13 @@
         </div>
 
         <div class="footer-kp-line">
+
           <span>Current Kp</span>
 
           <strong id="footerKpValue">–</strong>
 
           <span class="kp-pill-dot" id="footerKpDot"></span>
+
         </div>
 
         <small>View tonight's forecast →</small>
@@ -404,15 +1565,18 @@
 
 
     <!-- MAIN FOOTER NAVIGATION -->
+
     <div class="footer-grid footer-grid-polished">
 
 
       <!-- DESTINATIONS -->
+
       <div class="footer-col">
 
         <h4>Destinations</h4>
 
         <ul>
+
           <li>
             <a href="destinations/norway/">
               Norway
@@ -436,6 +1600,7 @@
               Sweden
             </a>
           </li>
+
         </ul>
 
         <a href="destinations/" class="footer-more">
@@ -446,6 +1611,7 @@
 
 
       <!-- EXPLORE -->
+
       <div class="footer-col">
 
         <h4>Explore</h4>
@@ -482,6 +1648,7 @@
 
 
       <!-- GUIDES -->
+
       <div class="footer-col">
 
         <h4>Popular Guides</h4>
@@ -524,6 +1691,7 @@
 
 
       <!-- ABOUT -->
+
       <div class="footer-col">
 
         <h4>About</h4>
@@ -558,6 +1726,7 @@
 
 
         <!-- SOCIALS -->
+
         <div class="footer-social">
 
           <a href="https://www.instagram.com/northernborealisofficial/"
@@ -565,13 +1734,15 @@
              rel="noopener noreferrer"
              aria-label="Instagram">
 
-            <svg width="18" height="18"
+            <svg width="18"
+                 height="18"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
                  stroke-width="2">
 
-              <rect x="2" y="2"
+              <rect x="2"
+                    y="2"
                     width="20"
                     height="20"
                     rx="5"
@@ -593,7 +1764,8 @@
              rel="noopener noreferrer"
              aria-label="Facebook">
 
-            <svg width="18" height="18"
+            <svg width="18"
+                 height="18"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
@@ -633,7 +1805,7 @@
                  viewBox="0 0 24 24"
                  fill="currentColor">
 
-              <path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.223-.937 1.58-6.685 1.58-6.685s-.389-.779-.389-1.937c0-1.816.951-3.194 2.138-3.194 1.009 0 1.497.757 1.497 1.664 0 1.013-.645 2.527-.975 3.93-.276 1.335.588 2.415 1.749 2.415 2.096 0 3.71-2.21 3.71-5.402 0-2.828-2.02-4.8-4.9-4.8-3.338 0-5.291 2.502-5.291 5.093 0 1.01.389 2.09.873 2.673.096.119.11.222.083.338-.091.378-.293 1.189-.332 1.355-.047.203-.145.248-.334.149-1.246-.656-2.027-2.708-2.027-4.365 0-3.728 2.713-7.15 7.824-7.15 4.11 0 7.304 2.926 7.304 6.841 0 4.082-2.572 7.361-6.144 7.361-1.201 0-2.33-.623-2.715-1.357-.595 2.279-.875 3.563-1.229 4.882 2.649-1.073 5.089-2.631 6.928-4.816 3.241-3.956 4.242-9.596 2.87-14.48C21.105 2.505 16.876 0 12 0z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.223-.937 1.58-6.685 1.58-6.685s-.389-.779-.389-1.937c0-1.816.951-3.194 2.138-3.194 1.009 0 1.497.757 1.497 1.664 0 1.013-.645 2.527-.975 3.93-.276 1.335.588 2.415 1.749 2.415 2.096 0 3.71-2.21 3.71-5.402 0-2.828-2.02-4.8-4.9-4.8-3.338 0-5.291 2.502-5.291 5.093 0 1.01.389 2.09.873 2.673.096.119.11.222.083.338-.091.378-.293 1.189-.332 1.355-.047.203-.145.248-.334.149-1.246-.656-2.027-2.708-2.027-4.365 0-3.728 2.713-7.15 7.824-7.15 4.11 0 7.304 2.926 7.304 6.841 0 4.082-2.572 7.361-6.144 7.361-1.201 0-2.33-.623-2.715-1.357-.595 2.279-.875 3.563-1.229 4.882 2.649-1.073 5.089-2.631 6.928-4.816 3.241-3.956 4.242-9.596 2.87-14.48C21.105 2.505 16.876 0 12 0z"></path>
 
             </svg>
 
@@ -647,6 +1819,7 @@
 
 
     <!-- COMPACT AFFILIATE DISCLOSURE -->
+
     <div class="footer-disclosure">
 
       <span>⚡</span>
@@ -662,6 +1835,7 @@
 
 
     <!-- BOTTOM -->
+
     <div class="footer-bottom footer-bottom-polished">
 
       <span>
@@ -677,7 +1851,8 @@
   </div>
 
 </footer>
-  
-  <script src="assets/js/main.js"></script>
+
+<script src="assets/js/main.js"></script>
+
 </body>
 </html>
