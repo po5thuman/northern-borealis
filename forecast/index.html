@@ -233,7 +233,24 @@
     if(keys.length>1){html+='<div class="secondary-days">'+keys.slice(1).map((k,i)=>{const max=Math.max(...grouped[k].map(r=>r.kp));return '<div class="forecast-card day-card"><div><div class="forecast-kicker">'+(i===0?'Tomorrow / Day 2':'Day 3')+'</div><h3>'+displayDate(k)+'</h3><p>Highest period: '+bestWindow(grouped[k])+'</p></div><div class="day-kp"><strong style="color:'+kpColor(max)+'">'+fmtKp(max)+'</strong><span>Maximum Kp</span></div></div>'}).join('')+'</div>'}
     html+='<div class="forecast-card meaning-card"><div class="meaning-icon">✦</div><div><h3>What does today\'s Kp mean?</h3><p>'+ (firstMax>=5?'NOAA is forecasting geomagnetic storm-level activity during at least one 3-hour period. Higher Kp can expand auroral visibility farther from the polar regions, but local cloud cover and darkness remain essential.':'The forecast remains below NOAA geomagnetic storm level. That does <strong>not</strong> mean there will be no Northern Lights in Arctic destinations: locations beneath the auroral oval can see aurora during relatively low planetary Kp.') +'</p></div></div>'+scaleHtml();dash.innerHTML=html;
   }catch(e){console.error(e);dash.innerHTML='<div class="forecast-card forecast-error">Unable to load the live NOAA forecast right now. Please try again shortly.</div>';document.getElementById('forecastUpdated').textContent='Live data temporarily unavailable'}}
-  function loadImage(id,url,alt){const box=document.getElementById(id);const img=new Image();img.src=url;img.alt=alt;img.loading='lazy';img.onload=()=>{box.innerHTML='';box.appendChild(img)};img.onerror=()=>{box.textContent='Unable to load this NOAA forecast map right now.'}}
+  function loadImage(id, url, alt) {
+  const box = document.getElementById(id);
+  const img = new Image();
+
+  img.alt = alt;
+  img.decoding = 'async';
+
+  img.onload = () => {
+    box.innerHTML = '';
+    box.appendChild(img);
+  };
+
+  img.onerror = () => {
+    box.textContent = 'Unable to load this NOAA forecast map right now.';
+  };
+
+  img.src = url + '?v=' + Date.now();
+}
   document.addEventListener('DOMContentLoaded',()=>{loadForecast();loadImage('tonight-forecast',TONIGHT_MAP,"Tonight's NOAA aurora view-line forecast");loadImage('tomorrow-forecast',TOMORROW_MAP,"Tomorrow night's NOAA aurora view-line forecast")});
 })();
 </script>
